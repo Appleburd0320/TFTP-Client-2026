@@ -1,0 +1,41 @@
+Timeout: retry 1/5
+Server TID: 37651
+DATA 1: 0 bytes
+Download complete: sample.bin
+PASS get 0 0
+Timeout: retry 1/5
+Server TID: 37975
+ACK 1: 0 bytes uploaded
+Upload complete: sample.bin
+PASS put 0 0
+Timeout: retry 1/5
+Server TID: 54352
+DATA 1: 512 bytes
+DATA 2: 0 bytes
+Download complete: sample.bin
+PASS get 512 0
+Timeout: retry 1/5
+Server TID: 46963
+ACK 1: 512 bytes uploaded
+ACK 2: 0 bytes uploaded
+Upload complete: sample.bin
+PASS put 512 0
+Timeout: retry 1/5
+Server TID: 51665
+DATA 1: 512 bytes
+DATA 2: 512 bytes
+DATA 3: 76 bytes
+Download complete: sample.bin
+PASS get 1100 0
+Timeout: retry 1/5
+Server TID: 43634
+ACK 1: 512 bytes uploaded
+ACK 2: 512 bytes uploaded
+ACK 3: 76 bytes uploaded
+Upload complete: sample.bin
+PASS put 1100 0
+Timeout: retry 1/5
+PASS get 0 1
+Timeout: retry 1/5
+PASS put 3 6
+ALL 8 CASES PASSED
